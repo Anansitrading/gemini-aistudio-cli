@@ -33,8 +33,8 @@ gemini-cli = "gemini_cli.cli:main"
 gemini-cli-refresh = "gemini_cli.refresh_daemon:main"
 
 [project.urls]
-Homepage = "https://github.com/davidkijkosimpson/gemini-cli"
-Issues = "https://github.com/davidkijkosimpson/gemini-cli/issues"
+Homepage = "https://github.com/Anansitrading/gemini-aistudio-cli"
+Issues = "https://github.com/Anansitrading/gemini-aistudio-cli/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -28,7 +28,7 @@ Google AI Studio's browser interface has **significantly higher rate limits** th
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/davidkijkosimpson/gemini-cli.git
+git clone https://github.com/Anansitrading/gemini-aistudio-cli.git
 cd gemini-cli
 
 # 2. Create virtual environment
@@ -49,7 +49,7 @@ playwright install-deps chromium
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/davidkijkosimpson/gemini-cli.git
+git clone https://github.com/Anansitrading/gemini-aistudio-cli.git
 cd gemini-cli
 
 # 2. Create virtual environment
@@ -71,7 +71,7 @@ sudo dnf install -y libX11 libXcomposite libXdamage libXext libXfixes \
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/davidkijkosimpson/gemini-cli.git
+git clone https://github.com/Anansitrading/gemini-aistudio-cli.git
 cd gemini-cli
 
 # 2. Create virtual environment
@@ -89,7 +89,7 @@ playwright install chromium
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/davidkijkosimpson/gemini-cli.git
+git clone https://github.com/Anansitrading/gemini-aistudio-cli.git
 cd gemini-cli
 
 # 2. Create virtual environment
