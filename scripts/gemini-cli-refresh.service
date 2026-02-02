@@ -1,0 +1,18 @@
+[Unit]
+Description=Gemini CLI Cookie Refresh Daemon
+After=network.target
+
+[Service]
+Type=simple
+User=%i
+ExecStart=/usr/local/bin/gemini-cli-refresh start --foreground
+ExecStop=/usr/local/bin/gemini-cli-refresh stop
+Restart=on-failure
+RestartSec=60
+
+# Allow Chrome to run
+Environment=DISPLAY=:0
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
+
+[Install]
+WantedBy=multi-user.target

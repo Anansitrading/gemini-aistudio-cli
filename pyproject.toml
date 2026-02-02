@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-cli"
+version = "0.1.0"
+description = "Google AI Studio video analysis CLI with browser-level rate limits"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "David Simpson", email = "david@kijko.nl"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "httpx>=0.27.0",
+    "websocket-client>=1.7.0",
+    "requests>=2.31.0",
+    "playwright>=1.40.0",
+]
+
+[project.scripts]
+gemini-cli = "gemini_cli.cli:main"
+gemini-cli-refresh = "gemini_cli.refresh_daemon:main"
+
+[project.urls]
+Homepage = "https://github.com/davidkijkosimpson/gemini-cli"
+Issues = "https://github.com/davidkijkosimpson/gemini-cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
